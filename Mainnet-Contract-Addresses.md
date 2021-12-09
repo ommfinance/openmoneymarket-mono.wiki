@@ -26,6 +26,7 @@
 |ommToken | cx1a29259a59f463a67bb2ef84398b30ca56b5830a|
 |workerToken | cx718eb47bcf1da56a32afa53ad128844adcfc8211|
 |stakedLp | cx015c7f8884d43519aa2bcf634140bd7328730cb6|
+|bnUSD | cx88fd7df7ddff82f7cc735c871dc519838cb235bb|
 |dbnUSD | cx440d7bf3607246a6d73ac089ee8d87fc62a68c80|
 |obnUSD | cx333b95ba1ab735533dc86f81501514083879cde5|
 
