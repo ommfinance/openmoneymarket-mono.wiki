@@ -7,6 +7,6 @@
 | liquidationBonus|0.1|0.1|0.1|0.1|0.1|0.1|In percentage, (0.1 ~ 10%)|
 | borrowThreshold|0.9|0.9|0.9|0.9|0.9|0.9|In percentage, (0.9 ~ 90%)|
 | usageAsCollateralEnabled|1|1|1|0|1|1|In boolean|
-| borrowingEnabled|0|1|1|1|0|1|In boolean|
+| borrowingEnabled|1|1|1|1|0|1|In boolean|
 | isActive|1|1|1|1|1|1|In boolean|
 | isFreezed|0|0|0|0|0|0|in boolean|
