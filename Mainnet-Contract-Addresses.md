@@ -29,6 +29,11 @@
 |bnUSD | cx88fd7df7ddff82f7cc735c871dc519838cb235bb|
 |dbnUSD | cx440d7bf3607246a6d73ac089ee8d87fc62a68c80|
 |obnUSD | cx333b95ba1ab735533dc86f81501514083879cde5|
+|BALN | cxf61cd5a45dc9f91c15aa65831a30a90d59a09619|
+|oBALN | cx0b33a9e5ee380b5d76223dd5396a20833bbb84a9|
+|dBALN | cx3dd0f6f2e16da7a60c1b34086bbd7943af7b55f3|
+|oOMM | cx0a075eb7bc938b8ec49b1a7e9c83d83dd89f9324|
+|dOMM | cx07e2ae66d804bf8a86d68c9348e83271456994ee|
 
 Dummy Addresses used for OMM/* pool for reward distribution
 |Pool name | Addresses|
