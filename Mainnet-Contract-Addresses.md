@@ -34,6 +34,8 @@
 |dBALN | cx3dd0f6f2e16da7a60c1b34086bbd7943af7b55f3|
 |oOMM | cx0a075eb7bc938b8ec49b1a7e9c83d83dd89f9324|
 |dOMM | cx07e2ae66d804bf8a86d68c9348e83271456994ee|
+|bOMM | cxeaff5a10cb72bf85965b8b4af3e708ab772b7921|
+|rewardWeightController | cxab8087bd0641adb71563ce1734068f760644d417|
 
 Dummy Addresses used for OMM/* pool for reward distribution
 |Pool name | Addresses|
